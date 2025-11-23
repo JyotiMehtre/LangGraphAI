@@ -1,0 +1,23 @@
+[project]
+name = "mailtoner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.3",
+    "langchain-google-vertexai>=3.0.3",
+    "langgraph[sqlite]>=1.0.2",
+    "langgraph-checkpoint-sqlite>=3.0.0",
+    "langgraph-cli[inmem,inmen]>=0.4.7",
+    "python-dotenv>=1.2.1",
+    "langchain-tavily>=0.2.13",
+    "tavily-python>=0.7.13",
+    "psycopg[binary,pool]>=3.2.13",
+    "sqlalchemy",
+    "langgraph-checkpoint-postgres",
+    "langmem",
+    "langchain-core",
+    "xxhash",
+    "pydantic",
+]

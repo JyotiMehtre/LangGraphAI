@@ -1,0 +1,9 @@
+{
+    "dependencies": ".",
+    "graphs": {
+        "toner": "toner:graph",
+        "historian": "historian:graph",
+        "mathematician": "math_graph:graph"  
+    }
+    
+}
